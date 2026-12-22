@@ -20,7 +20,7 @@ body.home {
 /* ── 首頁 hero ── */
 .dojo-hero { max-width: 1180px; margin: 0 auto; padding: 40px 32px 8px; }
 .dojo-hero .badge {
-  display: inline-block; background: var(--primary-light); color: var(--primary-dark);
+  display: inline-block; background: var(--primary-light); color: #a34a00;
   font-weight: 700; font-size: 13px; padding: 5px 14px; border-radius: 999px; margin-bottom: 14px;
 }
 .dojo-hero h2 { font-size: clamp(26px, 4.5vw, 40px); font-weight: 900; line-height: 1.18; letter-spacing: -.02em; }
@@ -74,12 +74,12 @@ body.home {
 .unit-card.unit-done { border-color: var(--success); }
 .unit-card.unit-done::after {
   content: '✓ 結業'; position: absolute; top: 14px; right: 14px; background: var(--success-light);
-  color: var(--success); font-size: 12px; font-weight: 800; padding: 3px 10px; border-radius: 999px;
+  color: #16743b; font-size: 12px; font-weight: 800; padding: 3px 10px; border-radius: 999px;
 }
 .unit-card.locked { opacity: .62; pointer-events: none; }
 .unit-card.locked::after {
   content: '🔒 第二波'; position: absolute; top: 14px; right: 14px; background: var(--bg-soft);
-  color: var(--text-muted); font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
+  color: #666; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
 }
 
 /* ── 教學頁 ── */
@@ -119,21 +119,21 @@ pre.demo-code .num { color: #fdba74; }
   background: var(--bg-card); font-family: var(--mono); font-weight: 700; font-size: 14px; color: var(--text-soft);
   display: grid; place-items: center; cursor: pointer; transition: all .15s; touch-action: manipulation; user-select: none;
 }
-.prob-pill[aria-current="true"] { background: var(--primary); color: #fff; border-color: var(--primary); }
+.prob-pill[aria-current="true"] { background: #b35500; color: #fff; border-color: var(--primary); }
 .prob-pill.passed { border-color: var(--success); color: var(--success); }
-.prob-pill.passed[aria-current="true"] { background: var(--success); color: #fff; }
+.prob-pill.passed[aria-current="true"] { background: #1a7f42; color: #fff; }
 .prob-pill.challenge { border-style: dashed; border-color: var(--purple); color: var(--purple); }
-.prob-pill.challenge[aria-current="true"] { background: var(--purple); color: #fff; }
+.prob-pill.challenge[aria-current="true"] { background: #924dd4; color: #fff; }
 
 .prac-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 18px; align-items: start; }
 @media (max-width: 900px) { .prac-grid { grid-template-columns: 1fr; } }
 
 .prob-panel { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 22px 24px; box-shadow: var(--shadow-sm); }
-.prob-panel .pp-tag { display: inline-block; font-family: var(--mono); font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: var(--bg-soft); color: var(--text-muted); }
-.prob-panel .pp-tag.challenge { background: var(--purple-light); color: var(--purple); }
+.prob-panel .pp-tag { display: inline-block; font-family: var(--mono); font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: var(--bg-soft); color: #666; }
+.prob-panel .pp-tag.challenge { background: var(--purple-light); color: #813ec2; }
 .prob-panel h2 { font-size: 21px; font-weight: 800; margin: 10px 0 8px; }
 .prob-panel .pp-desc { font-size: 15px; color: var(--text-soft); line-height: 1.8; }
-.prob-panel .pp-desc code { font-family: var(--mono); background: var(--bg-soft); padding: 1px 6px; border-radius: 6px; font-size: 13.5px; color: var(--primary-dark); }
+.prob-panel .pp-desc code { font-family: var(--mono); background: var(--bg-soft); padding: 1px 6px; border-radius: 6px; font-size: 13.5px; color: #a34a00; }
 .pp-examples { margin: 14px 0; }
 .pp-examples table { width: 100%; border-collapse: collapse; font-family: var(--mono); font-size: 13px; }
 .pp-examples th, .pp-examples td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; }
@@ -151,7 +151,7 @@ pre.demo-code .num { color: #fdba74; }
 .cm-host .cm-editor { height: 320px; font-size: 15px; }
 .cm-host .cm-editor.cm-focused { outline: none; }
 .cm-host .cm-scroller { font-family: var(--mono); line-height: 1.65; }
-.cm-host .cm-gutters { background: #f8fafc; border-right: 1px solid var(--border); color: #94a3b8; }
+.cm-host .cm-gutters { background: #f8fafc; border-right: 1px solid var(--border); color: #5e6d82; }
 @media (max-width: 900px) { .cm-host .cm-editor { height: 240px; } }
 
 .editor-actions { display: flex; gap: 10px; flex-wrap: wrap; padding: 12px; background: var(--bg-card); border: 1px solid var(--border); border-top: none; border-radius: 0 0 var(--radius-lg) var(--radius-lg); }
@@ -159,7 +159,7 @@ pre.demo-code .num { color: #fdba74; }
   min-height: 44px; padding: 0 20px; border-radius: 12px; font-weight: 800; font-size: 15px; border: none;
   cursor: pointer; display: inline-flex; align-items: center; gap: 7px; touch-action: manipulation; transition: filter .15s, transform .1s;
 }
-.btn-run { background: var(--primary); color: #fff; flex: 1; min-width: 140px; justify-content: center; box-shadow: 0 4px 14px var(--primary-glow); }
+.btn-run { background: #b35500; color: #fff; flex: 1; min-width: 140px; justify-content: center; box-shadow: 0 4px 14px var(--primary-glow); }
 .btn-run:active { transform: translateY(1px); }
 .btn-run:disabled { background: var(--text-light); box-shadow: none; cursor: progress; }
 .btn-hint { background: var(--warning-light); color: #92400e; border: 1px solid #fcd34d; }
@@ -204,7 +204,7 @@ pre.demo-code .num { color: #fdba74; }
   min-height: 44px; padding: 0 20px; border-radius: 12px; font-weight: 800; font-size: 15px; border: none;
   cursor: pointer; display: inline-flex; align-items: center; justify-content: center; touch-action: manipulation;
 }
-.sc-next { background: var(--primary); color: #fff; }
+.sc-next { background: #b35500; color: #fff; }
 .sc-stay { background: var(--bg-soft); color: var(--text-soft); }
 
 @keyframes popIn { from { transform: scale(.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }

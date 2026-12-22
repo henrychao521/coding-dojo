@@ -107,7 +107,7 @@ a { color: inherit; text-decoration: none; transition: color .2s var(--easing); 
   font-weight: 500;
 }
 .topnav a:hover {
-  color: var(--primary-dark);
+  color: #a34a00;
   background: var(--primary-light);
 }
 
@@ -324,7 +324,7 @@ a { color: inherit; text-decoration: none; transition: color .2s var(--easing); 
 }
 .hero-carousel:hover .hc-nav { opacity: 1; }
 .hc-nav:hover {
-  background: var(--primary);
+  background: #b35500;
   color: #fff;
   transform: translateY(-50%) scale(1.08);
 }
@@ -571,7 +571,7 @@ a { color: inherit; text-decoration: none; transition: color .2s var(--easing); 
 .card-4 .card-tag { background: var(--success-light); color: #1b6e3a; }
 .card-5 .card-tag { background: var(--purple-light); color: #6f3aa6; }
 .card-locked { opacity: .55; cursor: default; }
-.card-locked .card-tag { background: #efefef; color: #888; }
+.card-locked .card-tag { background: #efefef; color: #666; }
 
 /* === Showcase（實際畫面）=== */
 .showcase {
@@ -785,7 +785,7 @@ footer {
 }
 .module-step {
   font-size: 12px;
-  color: var(--primary-dark);
+  color: #a34a00;
   background: var(--primary-light);
   padding: 5px 12px;
   border-radius: 999px;
@@ -805,7 +805,7 @@ footer {
   border-radius: 8px;
   transition: all .2s var(--easing);
 }
-.module-back:hover { color: var(--primary); background: var(--primary-light); }
+.module-back:hover { color: #a34a00; background: var(--primary-light); }
 
 .module-nav-bottom {
   margin-top: 56px;
@@ -861,7 +861,7 @@ footer {
 .view-tab:hover { background: rgba(255,255,255,.6); }
 .view-tab.active {
   background: #fff;
-  color: var(--primary-dark);
+  color: #b35200;
   box-shadow: 0 2px 8px rgba(0,0,0,.06);
 }
 .view-tab .tab-icon { font-size: 22px; }
@@ -1494,12 +1494,12 @@ footer {
   transition: all .25s var(--easing);
 }
 .step-item.active .num {
-  background: var(--primary);
+  background: #b35500;
   color: #fff;
   box-shadow: 0 0 0 4px var(--primary-light);
 }
 .step-item.done .num {
-  background: var(--success);
+  background: #1a7f42;
   color: #fff;
 }
 .step-item .step-title { font-weight: 600; }
