@@ -144,7 +144,8 @@
       row.push(t); rows.push(row);
     });
     const csv = rows.map(r => r.map(c => `"${c}"`).join(',')).join('\n');
-    downloadBlob('﻿' + csv, `程式練功房_班級進度_${new Date().toISOString().slice(0, 10)}.csv`, 'text/csv;charset=utf-8');
+    // 檔名用當地日期（sv 的格式就是 2026-12-26）；toISOString 是世界標準時間，早上 8 點前會變成前一天
+    downloadBlob('﻿' + csv, `程式練功房_班級進度_${new Date().toLocaleDateString('sv')}.csv`, 'text/csv;charset=utf-8');
   };
 
   window.clearClass = function () {
