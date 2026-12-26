@@ -105,6 +105,8 @@ pre.demo-code .cmt { color: #94a3b8; font-style: italic; }
 pre.demo-code .kw { color: #f0abfc; }
 pre.demo-code .str { color: #86efac; }
 pre.demo-code .num { color: #fdba74; }
+/* 示範輸出也一樣：太長就在框裡左右捲，不把手機頁面撐寬 */
+pre.demo-out { overflow-x: auto; }
 
 /* 互動示範小盒 */
 .demo-box { background: linear-gradient(135deg, #eff6ff, #fff); border: 1px solid #bfdbfe; border-radius: var(--radius-lg); padding: 20px 22px; margin: 16px 0; }
